@@ -38,6 +38,10 @@ A professional, modular, production-grade I/O and relay controller board powered
 - **CAN Bus (TWAI):** 500kbps interface with automated heartbeat broadcasting, frame error counters, and bus-off auto-recovery.
 - **Network & Storage:** Dual STA/AP mode with automatic fallback to an AP access point and SPIFFS flash storage serving the responsive frontend web application.
 
+### 12 V automotive applications and INA3221 input protection
+
+The board can be used for prototyping with nominal 12 V automotive systems. Vehicle electrical systems can produce electrical noise and voltage transients that exceed the INA3221's input limits. The INA3221 supports bus-voltage measurements from 0 V to 26 V, with an absolute maximum input range of -0.3 V to +26 V. Add appropriately designed automotive input-protection and filtering circuitry to each monitored supply before connecting it to the INA3221, and verify that it keeps the input within these limits under expected operating and transient conditions. A nominal 12 V rating alone does not provide sufficient protection. This development board is not automotive-certified; provide any additional protection required by your application.
+
 ---
 
 ## 📂 Project Structure
